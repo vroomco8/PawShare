@@ -1,0 +1,29 @@
+{
+  "name": "pawshare",
+  "version": "1.0.0",
+  "description": "A market place called PawShare where students can sell/exchange items/supplies such as course readers, furniture, tech, etc for their fellow bears for less.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vroomco8/PawShare.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/vroomco8/PawShare/issues"
+  },
+  "homepage": "https://github.com/vroomco8/PawShare#readme",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

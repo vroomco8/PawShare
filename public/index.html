@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PawShare API Tester</title>
+  <style>
+    body { font-family: sans-serif; max-width: 600px; margin: 2rem auto; }
+    label { display: block; margin-bottom: 0.5rem; }
+    input, select { display: block; width: 100%; }
+    pre { background: #f2f2f2; padding: 1rem; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <h1>PawShare</h1>
+
+  <label>Item ID (for GET one, PUT, DELETE) <input id="id" type="number" value="1"></label>
+
+  <form id="form">
+    <label>Title <input name="title" value="Standing Fan"></label>
+    <label>Description <input name="description" value="Works well."></label>
+    <label>Price <input name="price" type="number" value="20"></label>
+    <label>Category <input name="category" value="Appliances"></label>
+    <label>Condition <input name="condition" value="Used"></label>
+    <label>Location <input name="location" value="Southside"></label>
+    <label>Seller name <input name="sellerName" value="Test Seller"></label>
+    <label>Seller email <input name="sellerEmail" value="test.seller@berkeley.edu"></label>
+    <label>Status
+      <select name="status">
+        <option>Available</option>
+        <option>Sold</option>
+      </select>
+    </label>
+  </form>
+
+  <button id="getAll">GET all</button>
+  <button id="getOne">GET one</button>
+  <button id="create">POST</button>
+  <button id="update">PUT</button>
+  <button id="remove">DELETE</button>
+
+  <h2 id="result">Click a button</h2>
+  <pre id="output"></pre>
+
+  <script src="app.js"></script>
+</body>
+</html>
