@@ -1,46 +1,34 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>PawShare API Tester</title>
-  <style>
-    body { font-family: sans-serif; max-width: 600px; margin: 2rem auto; }
-    label { display: block; margin-bottom: 0.5rem; }
-    input, select { display: block; width: 100%; }
-    pre { background: #f2f2f2; padding: 1rem; white-space: pre-wrap; }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PawShare | Berkeley Course Readers</title>
+  <link rel="stylesheet" href="styles/index.css">
 </head>
 <body>
-  <h1>PawShare</h1>
-
-  <label>Item ID (for GET one, PUT, DELETE) <input id="id" type="number" value="1"></label>
-
-  <form id="form">
-    <label>Title <input name="title" value="Standing Fan"></label>
-    <label>Description <input name="description" value="Works well."></label>
-    <label>Price <input name="price" type="number" value="20"></label>
-    <label>Category <input name="category" value="Appliances"></label>
-    <label>Condition <input name="condition" value="Used"></label>
-    <label>Location <input name="location" value="Southside"></label>
-    <label>Seller name <input name="sellerName" value="Test Seller"></label>
-    <label>Seller email <input name="sellerEmail" value="test.seller@berkeley.edu"></label>
-    <label>Status
-      <select name="status">
-        <option>Available</option>
-        <option>Sold</option>
-      </select>
-    </label>
-  </form>
-
-  <button id="getAll">GET all</button>
-  <button id="getOne">GET one</button>
-  <button id="create">POST</button>
-  <button id="update">PUT</button>
-  <button id="remove">DELETE</button>
-
-  <h2 id="result">Click a button</h2>
-  <pre id="output"></pre>
-
-  <script src="app.js"></script>
+  <nav class="wrap" aria-label="Main navigation">
+    <a class="brand" href="index.html">PawShare<span>.</span></a>
+    <a class="primary home-link" href="marketplace.html">Marketplace</a>
+  </nav>
+  <main class="wrap">
+    <header class="hero">
+      <div>
+        <h1>Course readers, passed on.</h1>
+        <p>Buy or trade used course readers with fellow Berkeley students.</p>
+        <a href="marketplace.html">Browse readers ↓</a>
+      </div>
+      <img src="assets/campus-tote.webp" alt="A tote bag filled with books" width="840" height="560">
+    </header>
+    <section>
+      <h2>How PawShare works</h2>
+      <ol>
+        <li>Search for the reader by course code.</li>
+        <li>Check its photo, condition, and price or trade offer.</li>
+        <li>Email the seller to arrange pickup if they provided an address.</li>
+      </ol>
+    </section>
+  </main>
+  <footer class="wrap">PawShare · Berkeley course reader marketplace</footer>
 </body>
 </html>
