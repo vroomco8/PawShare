@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PawShare · Berkeley student marketplace</title>
+  <link rel="stylesheet" href="styles/index.css">
+  <script src="scripts/marketplace.js" defer></script>
+</head>
+<body>
+  <nav class="wrap" aria-label="Main navigation">
+    <a class="brand" href="index.html">PawShare<span>.</span></a>
+    <div class="actions">
+      <button id="saved" type="button" aria-pressed="false">Saved</button>
+      <button id="post" class="primary" type="button">+ Post a reader</button>
+    </div>
+  </nav>
+  <main class="wrap">
+    <section id="browse">
+      <h2>Browse course readers</h2>
+      <div class="filters">
+        <label>Search <input id="search" type="search" placeholder="Try LEGALST 184"></label>
+        <label>Pickup spot <select id="spot"><option>All</option><option>Doe Library</option><option>RSF</option><option>Student Union</option><option>North Gate</option></select></label>
+        <label>Listing type <select id="type"><option value="all">All types</option><option value="sale">For sale</option><option value="trade">For trade</option></select></label>
+        <label>Price <select id="price"><option value="">Any price</option><option value="10">$10 or less</option><option value="20">$20 or less</option></select></label>
+      </div>
+      <p id="status" role="status">Loading listings…</p>
+      <div id="cards" class="grid"></div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <ul class="footer-links">
+      <li><a href="#browse">Browse listings</a></li>
+      <li><a href="https://www.berkeley.edu/">UC Berkeley</a></li>
+    </ul>
+  </footer>
+
+  <dialog id="listing-dialog" aria-labelledby="detail-title">
+    <form method="dialog"><button class="close" aria-label="Close listing">×</button></form>
+    <h2 id="detail-title"></h2>
+    <img id="detail-photo" alt="">
+    <p id="detail-offer"></p>
+    <p id="detail-description"></p>
+    <p id="detail-pickup"></p>
+    <a id="contact" hidden>Contact seller by email</a>
+  </dialog>
+
+  <dialog id="post-dialog" aria-labelledby="post-title">
+    <form method="dialog"><button class="close" aria-label="Close form">×</button></form>
+    <h2 id="post-title">Post a reader</h2>
+    <form id="post-form">
+      <label>Reader title <input name="title" required maxlength="80"></label>
+      <label>Course code <input name="course" required maxlength="30" placeholder="LEGALST 184"></label>
+      <label>Condition <select name="condition"><option>Like new</option><option>Good</option><option>Fair</option></select></label>
+      <label>Pickup spot <select name="spot"><option>Doe Library</option><option>RSF</option><option>Student Union</option><option>North Gate</option></select></label>
+      <label>Listing type <select name="type" id="post-type"><option value="sale">For sale</option><option value="trade">For trade</option></select></label>
+      <label><span id="offer-label">Price in dollars</span> <input name="offer" required maxlength="80" inputmode="decimal"></label>
+      <label>Description <textarea name="description" maxlength="400" rows="3"></textarea></label>
+      <label>Reader photo (JPEG, PNG, or WebP, up to 2 MB) <input name="photo" type="file" accept="image/jpeg,image/png,image/webp" required></label>
+      <img id="photo-preview" alt="Preview of your reader photo" hidden>
+      <label>Berkeley email (optional, shown on listing) <input name="contact" type="email" placeholder="you@berkeley.edu"></label>
+      <p id="form-status" role="status"></p>
+      <button class="primary" type="submit">Publish listing</button>
+    </form>
+  </dialog>
+</body>
+</html>
